@@ -1,0 +1,65 @@
+# Node dependencies
+node_modules/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+.*
+!.gi*
+
+# Build output
+dist/
+build/
+out/
+public/dist/
+public/build/
+
+# Caches
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vite/
+.astro/
+.svelte-kit/
+.jspm_packages/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Testing coverage
+coverage/
+nyc_output/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.eslintcache
+*.pem
+*.key
+*.local
+
+# Deployment caches / platform folders
+.vercel/
+.netlify/
+.firebase/
+
+# Optional: lockfiles are generally committed; uncomment to ignore if using different workflow
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
